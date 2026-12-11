@@ -19,3 +19,7 @@ secrets:
   - id: discord-client-id
     paths:
       - packages/data-provider/src/channelProvider.spec.ts
+  - id: slack-access-token
+    paths:
+      - "client/dist/assets/locale-*.js"
+    statement: "Compiled UI locale placeholder string (xoxb-xxxxxxxxxxxx), not a real Slack token."
