@@ -1,0 +1,21 @@
+# Confirmed false-positive unit-test fixtures and UI placeholder strings (not real secrets)
+secrets:
+  - id: github-pat
+    paths:
+      - packages/api/src/agents/events/webhook/read.spec.ts
+  - id: slack-access-token
+    paths:
+      - packages/api/src/channels/slackDispatch.spec.ts
+      - client/dist/assets/
+      - client/src/locales/
+  - id: jwt-token
+    paths:
+      - client/src/lib/rum/redact.spec.ts
+      - packages/api/src/agents/failures/terminal.spec.ts
+      - packages/data-schemas/src/config/parsers.spec.ts
+  - id: discord-client-secret
+    paths:
+      - client/src/routes/DiscordResult.tsx
+  - id: discord-client-id
+    paths:
+      - packages/data-provider/src/channelProvider.spec.ts
